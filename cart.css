@@ -1,0 +1,95 @@
+h2{
+    align-items: center;
+    align-content: center;
+    color: #000;
+    text-decoration:none;
+    text-align: center;
+}
+
+.body{
+    background: #eee;
+}
+.btn{
+    border: 1px solid;
+    margin-top: 1rem;
+    display: inline-block;
+    padding: .8rem 3rem;
+    font-size: 1.7rem;
+    border-radius: .5rem;
+    color: #000;
+    cursor: pointer;
+
+}
+.btn:hover{
+    background: green;
+    color: #fff;
+}
+
+.cart{
+    position: absolute;
+   
+    border:1px solid;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    width: 60rem;
+    left:20rem;
+    right: 20rem;
+    background: #fff;
+    box-shadow: var(--box-shadow);
+
+}
+.cart .box{
+   border: 0px solid gray;
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin: 1rem 0;
+    gap:1rem;
+
+}
+.cart .box img{
+    height: 10rem;
+
+    
+}
+.cart .box  .fa-trash{
+    font-size: 2rem;;
+    position: absolute;
+    top:50%;
+    right: 2rem;
+    cursor: pointer;
+    color:var(--light-color);
+    transform: translateY(-50%);
+
+}
+.cart .box  .fa-trash:hover{
+    color: grey;
+}
+.cart .box{
+    color: var(--black);
+    font-size: 1.7rem;
+    padding-bottom: 1rem;
+}
+.cart .box .content h3{
+    color: light-color;
+    font-size: 1.7rem;
+    padding-bottom: 1rem;
+
+}
+.cart .box .content span{
+    color: light-color;
+    font-size: 1.6rem;
+    padding-bottom: 1rem;
+
+}
+.cart .total{
+    font-size: 2.0rem;
+    padding: 1rem 0;
+    text-align: center;
+    color: #000;
+}
+.cart .btn{
+    display: block;
+    text-align: center;
+    margin: 1rem 0;
+}
